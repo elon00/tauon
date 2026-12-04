@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms tauon_reentrancy_blocked
+#print axioms tauon_underpaid_rejected
+#print axioms tauon_zero_owner_rejected
+#print axioms tauon_mint_preserves_cap
+#print axioms tauon_mint_conserves_supply_diff
+end LeanVerify
